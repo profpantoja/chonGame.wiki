@@ -9,33 +9,32 @@ To successfully complete this course, you must take the following exams. Please 
 
 - Read all instructions carefully.
 - Complete the exam within the given time limit.
-- Do not use external resources unless explicitly allowed.
-- Submit your answers before the deadline.
+- Submit your project before the deadline.
 
-Each exam consists of multiple-choice and written-response questions. **Good luck!** 🚀
+Each exam consists well-defined tasks. **Good luck!** 🚀
 
 ---
 
-## 📜 [Exam 1: Fundamentals](Exam-1)  
-**Description:** Covers fundamental concepts from Classes 1-3.  
+## 📜 [Exam 1: Contributions to the Repository](Exam-1)  
+**Description:** Covers fundamental concepts from Classes 1-6.  
 **Format:**  
-✅ 10 Multiple-choice questions  
-✅ 2 Short-answer questions  
+✅ Engage In Some Issues  
+✅ Contribute to the Repository  
 
 ---
 
-## 📜 [Exam 2: Advanced Topics](Exam-2)  
+## 📜 [Exam 2: Your Own Projects](Exam-2)  
 **Description:** Evaluates your understanding of advanced topics from Classes 4-6.  
 **Format:**  
-✅ 15 Multiple-choice questions  
-✅ 3 Short-answer questions  
+✅ Fork the Repository  
+✅ Create Your Own Game  
+✅ Publish a Video in One of the Following Social Media:[<img align="left" alt="Kadu Pantoja | Instagram" height="33px" src="https://logodownload.org/wp-content/uploads/2017/04/instagram-logo.png" />](https://www.instagram.com/prof.pantoja/)[![LinkedIn](images/linkedin.png)]
+✅ Tag me in the Post  
 
 ---
 
 ## ⏳ Submission & Deadlines  
-- **Exam 1 Due Date:** 📅 MM/DD/YYYY  
-- **Exam 2 Due Date:** 📅 MM/DD/YYYY  
-- Submit your answers via **[Submission Guidelines](Exam-Submission)**.  
-- Late submissions may receive a penalty unless prior approval is granted.
+- **Exam 1 Due Date:** 📅 10/02/2025  
+- **Exam 2 Due Date:** 📅 10/02/2025  
 
 [⬅ Back to Home](Home)
