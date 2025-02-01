@@ -24,7 +24,7 @@ Each exam consists well-defined tasks. **Good luck!** 🚀
 ---
 
 ## 📜 [Exam 2: Create Your Own Project](Exam-2)  
-**Description:** Evaluates your understanding of advanced topics from Classes 4-6.  
+**Description:** Using the Engine With Personal Touchs.  
 **Format:**  
 ✅ Fork the Repository  
 ✅ Create Your Own Game  
