@@ -28,7 +28,7 @@ Each exam consists in well-defined tasks. **Good luck!** 🚀
 **Format:**  
 ✅ Fork the Repository  
 ✅ Create Your Own Game  
-✅ Publish a Post With a Video/Images in One of the Following Social Media: [<img alt="Kadu Pantoja | Instagram" height="25px" src="https://logodownload.org/wp-content/uploads/2017/04/instagram-logo.png" />](https://www.instagram.com/prof.pantoja/) [<img alt="Kadu Pantoja | LinkedIn" height="25px" src="https://upload.wikimedia.org/wikipedia/commons/8/81/LinkedIn_icon.svg" />](https://www.linkedin.com/in/professorpantoja/)  
+✅ Publish a Post With Videos/Images in One of the Following Social Media: [<img alt="Kadu Pantoja | Instagram" height="25px" src="https://logodownload.org/wp-content/uploads/2017/04/instagram-logo.png" />](https://www.instagram.com/prof.pantoja/) [<img alt="Kadu Pantoja | LinkedIn" height="25px" src="https://upload.wikimedia.org/wikipedia/commons/8/81/LinkedIn_icon.svg" />](https://www.linkedin.com/in/professorpantoja/)  
 ✅ Tag me in the Post    
 
 ---
