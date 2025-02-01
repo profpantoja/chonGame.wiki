@@ -23,13 +23,13 @@ Each exam consists well-defined tasks. **Good luck!** 🚀
 
 ---
 
-## 📜 [Exam 2: Your Own Projects](Exam-2)  
+## 📜 [Exam 2: Create Your Own Project](Exam-2)  
 **Description:** Evaluates your understanding of advanced topics from Classes 4-6.  
 **Format:**  
 ✅ Fork the Repository  
 ✅ Create Your Own Game  
-✅ Publish a Video in One of the Following Social Media:[<img align="left" alt="Kadu Pantoja | Instagram" height="33px" src="https://logodownload.org/wp-content/uploads/2017/04/instagram-logo.png" />](https://www.instagram.com/prof.pantoja/)[![LinkedIn](images/linkedin.png)]
-✅ Tag me in the Post  
+✅ Publish a Video in One of the Following Social Media:[<img align="right" alt="Kadu Pantoja | Instagram" height="33px" src="https://logodownload.org/wp-content/uploads/2017/04/instagram-logo.png" />](https://www.instagram.com/prof.pantoja/)[<img align="right" alt="Kadu Pantoja | LinkedIn" height="33px" src="https://upload.wikimedia.org/wikipedia/commons/8/81/LinkedIn_icon.svg" />](https://www.linkedin.com/in/professorpantoja/)  
+✅ Tag me in the Post    
 
 ---
 
