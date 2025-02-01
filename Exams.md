@@ -11,7 +11,7 @@ To successfully complete this course, you must take the following exams. Please 
 - Complete the exam within the given time limit.
 - Submit your project before the deadline.
 
-Each exam consists well-defined tasks. **Good luck!** 🚀
+Each exam consists in well-defined tasks. **Good luck!** 🚀
 
 ---
 
