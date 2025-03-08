@@ -77,4 +77,5 @@ git branch -vv | awk '/: gone]/{print $1}' | xargs git branch -D
 git remote add desired-branch-name <forked-repo-url>
 git remote -v
 git fetch desired-branch-name
+git checkout -b desired-branch-name desired-branch-name/main
 ```
