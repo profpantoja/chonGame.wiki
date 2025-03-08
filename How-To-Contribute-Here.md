@@ -64,7 +64,7 @@ git merge <target-branch>
 git merge --abort
 ```
 
-- **Delete Local Branches That No Longer Exist Remotely.
+- **Delete Local Branches That No Longer Exist Remotely.**
 > To clean up local branches that no longer have a remote counterpart:
 ```
 git fetch --all --prune
