@@ -70,3 +70,11 @@ git merge --abort
 git fetch --all --prune
 git branch -vv | awk '/: gone]/{print $1}' | xargs git branch -D
 ```
+
+- **Add the Forked Repository as a Remote.**
+> This method allows you to integrate changes from a fork into your original repository while keeping full control:
+```
+git remote add desired-branch-name <forked-repo-url>
+git remote -v
+git fetch desired-branch-name
+```
