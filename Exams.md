@@ -27,13 +27,14 @@ Each exam consists in well-defined tasks. **Good luck!** 🚀
 **Description:** Using the Engine With Personal Touchs.  
 **Format:**  
 ✅ Fork the Repository  
-✅ Create Your Own Game Using the **Main** Branch
+✅ Create Your Own Game Using the **Main** Branch<br /> 
 ✅ The Game Must Have:
 - 3 Levels;
 - Cutomized Menus and Sounds;
 - Proportional Images;
-- Animation.<br /> 
-✅ Publish a Post With Videos/Images in One of the Following Social Media: [<img alt="Kadu Pantoja | Instagram" height="25px" src="https://logodownload.org/wp-content/uploads/2017/04/instagram-logo.png" />](https://www.instagram.com/prof.pantoja/) [<img alt="Kadu Pantoja | LinkedIn" height="25px" src="https://upload.wikimedia.org/wikipedia/commons/8/81/LinkedIn_icon.svg" />](https://www.linkedin.com/in/professorpantoja/)  
+- Animation.
+
+✅ Publish a Post With Videos/Images in One of the Following Social Media: [<img alt="Kadu Pantoja | LinkedIn" height="25px" src="https://upload.wikimedia.org/wikipedia/commons/8/81/LinkedIn_icon.svg" />](https://www.linkedin.com/in/professorpantoja/)  [<img alt="Kadu Pantoja | Instagram" height="25px" src="https://logodownload.org/wp-content/uploads/2017/04/instagram-logo.png" />](https://www.instagram.com/prof.pantoja/)  
 ✅ Tag me in the Post    
 
 ---
