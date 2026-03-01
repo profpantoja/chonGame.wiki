@@ -84,3 +84,7 @@ git checkout -b desired-branch-name the-user-who-forked/original-repo-from-user
 git remote add desired-branch-name https://github.com/profpantoja/chonGame/
 git push -u desired-branch-name desired-branch-name
 ```
+> How to remove all remotes:
+```
+for r in $(git remote); do git remote remove $r; done
+```
