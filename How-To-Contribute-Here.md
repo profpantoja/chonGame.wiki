@@ -74,8 +74,7 @@ git branch -vv | awk '/: gone]/{print $1}' | xargs git branch -D
 - **Add the Forked Repository as a Remote.**
 > This method allows you to integrate changes from a fork into your original repository while keeping full control:
 ```
-git remote add the-user-who-forked original-repo-from-user
-git remote -v
+git remote add the-user-who-forked original-repo-url
 git fetch the-user-who-forked
 git checkout -b desired-branch-name the-user-who-forked/original-repo-from-user
 ```
@@ -86,5 +85,6 @@ git push -u desired-branch-name desired-branch-name
 ```
 > How to remove all remotes:
 ```
+git remote -v
 for r in $(git remote); do git remote remove $r; done
 ```
