@@ -74,8 +74,13 @@ git branch -vv | awk '/: gone]/{print $1}' | xargs git branch -D
 - **Add the Forked Repository as a Remote.**
 > This method allows you to integrate changes from a fork into your original repository while keeping full control:
 ```
-git remote add desired-branch-name <forked-repo-url>
+git remote add the-user-who-forked original-repo-from-user
 git remote -v
-git fetch desired-branch-name
-git checkout -b desired-branch-name desired-branch-name/main
+git fetch the-user-who-forked
+git checkout -b desired-branch-name the-user-who-forked/original-repo-from-user
+```
+> How to send this new repo to chon-game repo:
+```
+git remote add desired-branch-name https://github.com/profpantoja/chonGame/
+git push -u desired-branch-name desired-branch-name
 ```
